@@ -7,9 +7,8 @@ from aiogram.fsm.context import FSMContext
 from aiogram.types import Message, ReplyKeyboardMarkup, KeyboardButton, ReplyKeyboardRemove
 
 # 1. BOT TOKEN VA ADMIN ID
-BOT_TOKEN = "8732387331:AAEnQIrcNlseGsH9a_tTuc_DdIIVX_Z2WYk"  
-ADMIN_ID = 7988011712
-
+BOT_TOKEN = "YOUR_BOT_TOKEN"  
+ADMIN_ID = 123456789  
 logging.basicConfig(level=logging.INFO)
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
